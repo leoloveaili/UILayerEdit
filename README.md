@@ -11,6 +11,16 @@
 
 ![背包布局演示](frontend/src/assets/case-backpack.webp)
 
+<img width="2390" height="1175" alt="image" src="https://github.com/user-attachments/assets/506294f3-87be-4f7f-9e1d-e6e9d0cdb1c5" />
+<img width="2328" height="1277" alt="image" src="https://github.com/user-attachments/assets/21a3dd12-5e9a-4621-b04b-b2247df1fc5e" />
+<img width="2361" height="1326" alt="image" src="https://github.com/user-attachments/assets/331bbf39-e8b5-444b-ac64-078af87da28f" />
+<img width="2533" height="1294" alt="image" src="https://github.com/user-attachments/assets/9225df7e-5a8d-47eb-8273-8e2077fe7222" />
+<img width="2509" height="1249" alt="image" src="https://github.com/user-attachments/assets/82468f90-7f61-447c-bbdf-3d38018d005c" />
+<img width="2496" height="1464" alt="image" src="https://github.com/user-attachments/assets/978b9156-6bdf-4753-860d-5dea617d757a" />
+
+
+
+
 ## 启动完整 SaaS
 
 需要 Docker Compose、Node.js 和 pnpm。以下命令适用于 PowerShell。运行前，在 `.env.m2.local` 中填写随机数据库密码与首次管理员密码。管理员密码长度为 12 至 256 字符。
