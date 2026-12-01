@@ -1,4 +1,4 @@
-# Game UI Studio
+# UILayerEdit-Game UI Studio
 
 把高保真游戏 UI 截图拆成透明 PNG、可复用美术资产和可编辑的 Unity UGUI 工程素材。网站提供拆分工作台、任务记录、资产库和运营后台。外部 Agent 也可以通过 HTTP API 接入同一生产流程。
 
