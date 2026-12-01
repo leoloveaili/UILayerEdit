@@ -4,8 +4,8 @@
 
 ## 工作流程
 
-1. 上传截图，查看识别出的唯一资产、图层位置和拆分提示。
-2. 确认生产范围，跟踪逐件交付。可以重做或替换素材。
+1. 上传一张图片（UI界面或者PPT图片），系统会分析查看识别出的唯一可拆分资产、图层位置和拆分提示。
+2. 智能拆分需要接入生图模型+LLM模型用来推理Agengt，专业拆分是人工要勾选拆分元素，确认生产范围。拆分后可以重做或替换素材。
 3. 核对重组预览，按版本下载透明 PNG、Manifest 或 Unity ZIP。
 4. 在 Unity 中使用随包导入器生成可编辑的 UGUI Prefab。
    <img width="2093" height="1327" alt="image" src="https://github.com/user-attachments/assets/bbdc40d2-116b-4ba6-ba7d-11d910a252cf" />
@@ -15,7 +15,6 @@
 
 <img width="2390" height="1175" alt="image" src="https://github.com/user-attachments/assets/506294f3-87be-4f7f-9e1d-e6e9d0cdb1c5" />
 <img width="2328" height="1277" alt="image" src="https://github.com/user-attachments/assets/21a3dd12-5e9a-4621-b04b-b2247df1fc5e" />
-<img width="2361" height="1326" alt="image" src="https://github.com/user-attachments/assets/331bbf39-e8b5-444b-ac64-078af87da28f" />
 <img width="2533" height="1294" alt="image" src="https://github.com/user-attachments/assets/9225df7e-5a8d-47eb-8273-8e2077fe7222" />
 <img width="2509" height="1249" alt="image" src="https://github.com/user-attachments/assets/82468f90-7f61-447c-bbdf-3d38018d005c" />
 <img width="2496" height="1464" alt="image" src="https://github.com/user-attachments/assets/978b9156-6bdf-4753-860d-5dea617d757a" />
