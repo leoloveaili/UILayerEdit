@@ -8,6 +8,8 @@
 2. 确认生产范围，跟踪逐件交付。可以重做或替换素材。
 3. 核对重组预览，按版本下载透明 PNG、Manifest 或 Unity ZIP。
 4. 在 Unity 中使用随包导入器生成可编辑的 UGUI Prefab。
+   <img width="2093" height="1327" alt="image" src="https://github.com/user-attachments/assets/bbdc40d2-116b-4ba6-ba7d-11d910a252cf" />
+
 
 ![背包布局演示](frontend/src/assets/case-backpack.webp)
 
