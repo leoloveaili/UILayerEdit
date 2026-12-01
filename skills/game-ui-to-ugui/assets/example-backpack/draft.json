@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 2,
+  "screenId": "backpack_principles_example",
+  "sourceSize": [
+    416,
+    240
+  ],
+  "assets": [
+    {
+      "id": "panel",
+      "category": "Panel",
+      "group": "backpack",
+      "splitLevel": "L1",
+      "file": "assets/panel.png",
+      "opaque": false,
+      "productionBatch": "runtime",
+      "sliceInsetsPx": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "displaySize": [
+        96,
+        56
+      ]
+    },
+    {
+      "id": "slot",
+      "category": "Slot",
+      "group": "backpack",
+      "splitLevel": "L1",
+      "file": "assets/slot.png",
+      "opaque": false,
+      "productionBatch": "runtime"
+    },
+    {
+      "id": "gem",
+      "category": "Item",
+      "group": "backpack",
+      "splitLevel": "L1",
+      "file": "assets/gem.png",
+      "opaque": false,
+      "productionBatch": "runtime"
+    },
+    {
+      "id": "track",
+      "category": "Bar",
+      "group": "progress",
+      "splitLevel": "L1",
+      "file": "assets/track.png",
+      "opaque": false,
+      "productionBatch": "runtime"
+    },
+    {
+      "id": "fill",
+      "category": "Bar",
+      "group": "progress",
+      "splitLevel": "L1",
+      "file": "assets/fill.png",
+      "opaque": false,
+      "productionBatch": "runtime"
+    }
+  ],
+  "layers": [
+    {
+      "instanceId": "panel_base",
+      "asset": "panel",
+      "box": [
+        8,
+        8,
+        400,
+        224
+      ],
+      "section": "Backpack",
+      "component": "Panel",
+      "fit": "stretch"
+    },
+    {
+      "instanceId": "backpack_title",
+      "key": "backpack_title",
+      "text": "Backpack",
+      "box": [
+        28,
+        17,
+        230,
+        25
+      ],
+      "section": "Backpack",
+      "component": "Title",
+      "fontSize": 20,
+      "color": "#d4efe4"
+    },
+    {
+      "instanceId": "slot_one_base",
+      "asset": "slot",
+      "box": [
+        28,
+        52,
+        100,
+        100
+      ],
+      "section": "Backpack",
+      "component": "Slot_01",
+      "boxSpace": "sprite",
+      "role": "inventorySlot",
+      "slot": 0
+    },
+    {
+      "instanceId": "slot_one_item",
+      "asset": "gem",
+      "box": [
+        28,
+        52,
+        100,
+        100
+      ],
+      "section": "Backpack",
+      "component": "Slot_01",
+      "boxSpace": "canvas"
+    },
+    {
+      "instanceId": "slot_one_count",
+      "key": "slot_one_count",
+      "text": "2",
+      "box": [
+        93,
+        120,
+        23,
+        21
+      ],
+      "section": "Backpack",
+      "component": "Slot_01",
+      "fontSize": 15,
+      "align": "right",
+      "style": "count"
+    },
+    {
+      "instanceId": "slot_two_base",
+      "asset": "slot",
+      "box": [
+        144,
+        52,
+        100,
+        100
+      ],
+      "section": "Backpack",
+      "component": "Slot_02",
+      "boxSpace": "sprite",
+      "role": "inventorySlot",
+      "slot": 1
+    },
+    {
+      "instanceId": "xp_background",
+      "asset": "track",
+      "box": [
+        28,
+        170,
+        334,
+        18
+      ],
+      "section": "Progress",
+      "component": "XP",
+      "boxSpace": "sprite",
+      "fit": "stretch"
+    },
+    {
+      "instanceId": "xp_fill",
+      "asset": "fill",
+      "box": [
+        28,
+        170,
+        334,
+        18
+      ],
+      "section": "Progress",
+      "component": "XP",
+      "boxSpace": "sprite",
+      "fit": "stretch",
+      "role": "meterFill",
+      "fraction": 0.3
+    },
+    {
+      "instanceId": "xp_label",
+      "key": "xp_label",
+      "text": "XP 30%",
+      "box": [
+        28,
+        194,
+        240,
+        20
+      ],
+      "section": "Progress",
+      "component": "XP",
+      "fontSize": 14,
+      "color": "#c3dcd1"
+    }
+  ]
+}

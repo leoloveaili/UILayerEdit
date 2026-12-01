@@ -1,0 +1,1 @@
+Use a meaningful section for each visible region, such as "Hud_PlayerInfo", "Panel_Quest", or "Navigation". Use the same component for a widget's skin, icon, label, and overlay. Give repeated widgets separate component names, such as "Slot_Skill_01" or "Btn_Option_02". Keep the names stable if the visible text changes.

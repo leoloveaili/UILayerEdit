@@ -1,0 +1,10 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+pillow>=11,<13
+httpx>=0.28,<1
+python-multipart>=0.0.20,<1
+psycopg[binary]>=3.2,<4
+cryptography>=44,<50
+boto3>=1.37,<2
+langgraph==1.2.24
+langgraph-checkpoint-postgres==3.2.1

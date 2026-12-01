@@ -1,0 +1,23 @@
+{
+  "name": "LayeredUgui.Editor",
+  "references": ["UnityEngine.UI", "Unity.TextMeshPro"],
+  "includePlatforms": ["Editor"],
+  "defineConstraints": ["GAMEUI_HAS_UGUI", "GAMEUI_TMP_BUNDLED || GAMEUI_TMP_PACKAGE"],
+  "versionDefines": [
+    {
+      "name": "com.unity.ugui",
+      "expression": "1.0.0",
+      "define": "GAMEUI_HAS_UGUI"
+    },
+    {
+      "name": "com.unity.ugui",
+      "expression": "2.0.0",
+      "define": "GAMEUI_TMP_BUNDLED"
+    },
+    {
+      "name": "com.unity.textmeshpro",
+      "expression": "3.0.0",
+      "define": "GAMEUI_TMP_PACKAGE"
+    }
+  ]
+}

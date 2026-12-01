@@ -1,0 +1,57 @@
+name: gameui-integration
+x-runtime: &runtime
+  image: gameui-integration:1.0.0
+  build:
+    context: ..
+    target: integration
+  depends_on:
+    db:
+      condition: service_healthy
+  volumes:
+    - artifacts:/data
+  environment: &runtime-env
+    GAMEUI_DATABASE_URL: "connect_timeout=5"
+    PGHOST: db
+    PGUSER: gameui
+    PGDATABASE: gameui
+    PGPASSWORD: ${GAMEUI_PG_PASSWORD:?Set the integration database password}
+    GAMEUI_DATA_DIR: /data
+    ARK_API_KEY: ${ARK_API_KEY:-}
+    ARK_VISION_MODEL: ${ARK_VISION_MODEL:-}
+    ARK_IMAGE_MODEL: ${ARK_IMAGE_MODEL:-doubao-seedream-5-5-261028}
+    GAMEUI_ARK_ANALYSIS_MAX_FEN: ${GAMEUI_ARK_ANALYSIS_MAX_FEN:-}
+    GAMEUI_ARK_IMAGE_MAX_FEN: ${GAMEUI_ARK_IMAGE_MAX_FEN:-}
+    GAMEUI_ARK_REVIEW_MAX_FEN: ${GAMEUI_ARK_REVIEW_MAX_FEN:-}
+    GAMEUI_COMPATIBLE_BASE_URL: ${GAMEUI_COMPATIBLE_BASE_URL:-}
+    GAMEUI_COMPATIBLE_IMAGE_API: ${GAMEUI_COMPATIBLE_IMAGE_API:-edits}
+    GAMEUI_STREAMING_GATEWAY_URL: ${GAMEUI_STREAMING_GATEWAY_URL:-}
+    GAMEUI_NORMALIZED_GROUNDING_MODEL: ${GAMEUI_NORMALIZED_GROUNDING_MODEL:-}
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: gameui
+      POSTGRES_DB: gameui
+      POSTGRES_PASSWORD: ${GAMEUI_PG_PASSWORD:?Set the integration database password}
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gameui -d gameui"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    <<: *runtime
+    ports:
+      - "127.0.0.1:${GAMEUI_INTEGRATION_PORT:-8011}:8000"
+    environment:
+      <<: *runtime-env
+      GAMEUI_INTEGRATION_PROJECT: ${GAMEUI_INTEGRATION_PROJECT:-}
+      GAMEUI_INTEGRATION_TOKEN: ${GAMEUI_INTEGRATION_TOKEN:-}
+  worker:
+    <<: *runtime
+    command: ["python", "-m", "backend.worker"]
+    restart: on-failure:3
+volumes:
+  db:
+  artifacts:

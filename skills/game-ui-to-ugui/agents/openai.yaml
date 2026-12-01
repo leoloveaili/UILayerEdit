@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game UI to UGUI"
+  short_description: "Rebuild game UI as layered PNG and UGUI"
+  default_prompt: "Use $game-ui-to-ugui to regenerate each visual layer of this screenshot and rebuild it as an editable Unity UGUI prefab."

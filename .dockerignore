@@ -1,0 +1,12 @@
+**
+!backend/
+!backend/*.py
+!backend/m2.sql
+!backend/requirements.txt
+!skills/
+!skills/game-ui-to-ugui/
+!skills/game-ui-to-ugui/**
+!frontend/
+!frontend/dist/
+!frontend/dist/**
+**/__pycache__/
