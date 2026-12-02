@@ -9,11 +9,7 @@
 3. 核对重组预览，按版本下载透明 PNG、Manifest 或 Unity ZIP。
 4. 在 Unity 中使用随包导入器生成可编辑的 UGUI Prefab。
    <img width="2093" height="1327" alt="image" src="https://github.com/user-attachments/assets/bbdc40d2-116b-4ba6-ba7d-11d910a252cf" />
-
-
-![背包布局演示](frontend/src/assets/case-backpack.webp)
-
-<img width="2390" height="1175" alt="image" src="https://github.com/user-attachments/assets/506294f3-87be-4f7f-9e1d-e6e9d0cdb1c5" />
+<img width="2560" height="1229" alt="002" src="https://github.com/user-attachments/assets/79b6cca8-028d-4262-ae2b-d88636020cb9" />
 <img width="2328" height="1277" alt="image" src="https://github.com/user-attachments/assets/21a3dd12-5e9a-4621-b04b-b2247df1fc5e" />
 <img width="2533" height="1294" alt="image" src="https://github.com/user-attachments/assets/9225df7e-5a8d-47eb-8273-8e2077fe7222" />
 <img width="2509" height="1249" alt="image" src="https://github.com/user-attachments/assets/82468f90-7f61-447c-bbdf-3d38018d005c" />
